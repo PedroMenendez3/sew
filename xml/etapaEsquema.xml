@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.uniovi.es etapa.xsd" nombre="Alcossebre a Castelló" numero="6" fecha="2026-08-27" tiempo-ganador="04:12:40" ciudad-inicial="Alcossebre" ciudad-final="Castelló" tipo="media-montana">
+    <longitud-etapa unidades="Kilómetros">177.5</longitud-etapa>
+    <velocidad-media-ganador unidades="Km/hora">42.15</velocidad-media-ganador>
+    <desnivel unidades="metros">3080</desnivel>
+    <referencia>https://www.lavuelta.es/es/etapa-6</referencia>
+    <referencia>https://www.alcaladexivert.es</referencia>
+    <referencia>https://www.castello.es</referencia>
+    <fotografia>multimedia/alcossebre.jpg</fotografia>
+    <fotografia>multimedia/castello.jpg</fotografia>
+    <video>multimedia/etapa6.mp4</video>
+    <sonido>multimedia/etapa6.mp3</sonido>
+    <puntos>
+        <lugar-salida>
+            <longitud unidades="decimales de grados">
+                0.24637886005159468
+            </longitud>
+            <latitud unidades="decimales de grados">
+                40.25208843246333
+            </latitud>
+            <altitud unidades="metros">
+                61
+            </altitud>
+        </lugar-salida>
+        <lugar-meta>
+            <longitud unidades="decimales de grados">
+                -0.033418816413908044
+            </longitud>
+            <latitud unidades="decimales de grados">
+                39.975854966707615
+            </latitud>
+            <altitud unidades="metros">
+                20
+            </altitud>
+        </lugar-meta>
+
+    </puntos>
+    <hitos>
+        <puerto categoria="segunda">
+            <longitud unidades="decimales de grados">
+                0.028613624078055677
+            </longitud>
+            <latitud unidades="decimales de grados">
+                40.30035207423199
+            </latitud>
+            <altitud unidades="metros">
+                804
+            </altitud>
+            <distancia unidades="kilómetros">44.6</distancia>
+        </puerto>
+        <puerto categoria="tercera">
+            <longitud unidades="decimales de grados">
+                -0.03292570652929555
+            </longitud>
+            <latitud unidades="decimales de grados">
+                40.276302987908295
+            </latitud>
+            <altitud unidades="metros">
+                785
+            </altitud>
+            <distancia unidades="kilómetros">66.1</distancia>
+        </puerto>
+        <puerto categoria="segunda">
+            <longitud unidades="decimales de grados">
+                0.026780232422614656
+            </longitud>
+            <latitud unidades="decimales de grados">
+                40.07539234658721
+            </latitud>
+            <altitud unidades="metros">
+                422
+            </altitud>
+            <distancia unidades="kilómetros">128.5</distancia>
+        </puerto>
+        <puerto categoria="primera">
+            <longitud unidades="decimales de grados">
+                0.031016042501969737
+            </longitud>
+            <latitud unidades="decimales de grados">
+                40.08580993898983
+            </latitud>
+            <altitud unidades="metros">
+                716
+            </altitud>
+            <distancia unidades="kilómetros">156.8</distancia>
+        </puerto>
+        <sprint tipo="intermedio">
+            <longitud unidades="decimales de grados">
+                0.06577228197922974
+            </longitud>
+            <latitud unidades="decimales de grados">
+                40.056233794649394
+            </latitud>
+            <altitud unidades="metros">
+                12
+            </altitud>
+            <distancia unidades="kilómetros">120.1</distancia>
+        </sprint>
+    </hitos>
+    <puntos-anonimos>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.22550705346686656</longitud>
+            <latitud unidades="decimales de grados">40.28099727585061</latitud>
+            <altitud unidades="metros">152</altitud>
+            <distancia unidades="kilómetros">3.8</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="Alcalà de Xivert">
+            <longitud unidades="decimales de grados">0.2292226483745205</longitud>
+            <latitud unidades="decimales de grados">40.30621140518416</latitud>
+            <altitud unidades="metros">158</altitud>
+            <distancia unidades="kilómetros">7.2</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.18945270186729118</longitud>
+            <latitud unidades="decimales de grados">40.30196437627948</latitud>
+            <altitud unidades="metros">252</altitud>
+            <distancia unidades="kilómetros">10.5</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.17304415750793622</longitud>
+            <latitud unidades="decimales de grados">40.29526901445062</latitud>
+            <altitud unidades="metros">185</altitud>
+            <distancia unidades="kilómetros">14.4</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="Cuevas de vinromá">
+            <longitud unidades="decimales de grados">0.13266623793039153</longitud>
+            <latitud unidades="decimales de grados">40.3199370260639</latitud>
+            <altitud unidades="metros">225</altitud>
+            <distancia unidades="kilómetros">20.2</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="La torre d'en Doménec">
+            <longitud unidades="decimales de grados">0.07753981942464752</longitud>
+            <latitud unidades="decimales de grados">40.26040590861103</latitud>
+            <altitud unidades="metros">285</altitud>
+            <distancia unidades="kilómetros">29.8</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.03618650838622671</longitud>
+            <latitud unidades="decimales de grados">40.274380755132185</latitud>
+            <altitud unidades="metros">475</altitud>
+            <distancia unidades="kilómetros">34.7</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.02619374386143433</longitud>
+            <latitud unidades="decimales de grados">40.3252218792009</latitud>
+            <altitud unidades="metros">831</altitud>
+            <distancia unidades="kilómetros">45.1</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.0500059735741062</longitud>
+            <latitud unidades="decimales de grados">40.3498130835499</latitud>
+            <altitud unidades="metros">661</altitud>
+            <distancia unidades="kilómetros">49.6</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="Albocàsser">
+            <longitud unidades="decimales de grados">0.023368225039393745</longitud>
+            <latitud unidades="decimales de grados">40.356328427008464</latitud>
+            <altitud unidades="metros">531</altitud>
+            <distancia unidades="kilómetros">52.5</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">-0.04709641645159285</longitud>
+            <latitud unidades="decimales de grados">40.29866131546185</latitud>
+            <altitud unidades="metros">470</altitud>
+            <distancia unidades="kilómetros">61.6</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="Benlloc">
+            <longitud unidades="decimales de grados">0.025157850774727836</longitud>
+            <latitud unidades="decimales de grados">40.21047915753382</latitud>
+            <altitud unidades="metros">308</altitud>
+            <distancia unidades="kilómetros">79.4</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="la Vall d'Alba">
+            <longitud unidades="decimales de grados">-0.033969017574786375</longitud>
+            <latitud unidades="decimales de grados">40.18093466567088</latitud>
+            <altitud unidades="metros">307</altitud>
+            <distancia unidades="kilómetros">85.7</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="Torre de la sal">
+            <longitud unidades="decimales de grados">0.14981490533552447</longitud>
+            <latitud unidades="decimales de grados">40.13674460533667</latitud>
+            <altitud unidades="metros">9</altitud>
+            <distancia unidades="kilómetros">107</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.09659160655416882</longitud>
+            <latitud unidades="decimales de grados">40.05873208815531</latitud>
+            <altitud unidades="metros">18</altitud>
+            <distancia unidades="kilómetros">117</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="El reboll, primera pasada">
+            <longitud unidades="decimales de grados">0.04578001136632342</longitud>
+            <latitud unidades="decimales de grados">40.05545459723432</latitud>
+            <altitud unidades="metros">81</altitud>
+            <distancia unidades="kilómetros">122</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.03487951388047953</longitud>
+            <latitud unidades="decimales de grados">40.077525110864606</latitud>
+            <altitud unidades="metros">368</altitud>
+            <distancia unidades="kilómetros">128</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">-0.008740116211212418</longitud>
+            <latitud unidades="decimales de grados">40.026528800361056</latitud>
+            <altitud unidades="metros">25</altitud>
+            <distancia unidades="kilómetros">138</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="Benicàssim">
+            <longitud unidades="decimales de grados">0.07146957903420663</longitud>
+            <latitud unidades="decimales de grados">40.05433947269255</latitud>
+            <altitud unidades="metros">6</altitud>
+            <distancia unidades="kilómetros">146</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="El reboll, segunda pasada">
+            <longitud unidades="decimales de grados">0.04578001136632342</longitud>
+            <latitud unidades="decimales de grados">40.05545459723432</latitud>
+            <altitud unidades="metros">75</altitud>
+            <distancia unidades="kilómetros">149</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">0.046233212123189836</longitud>
+            <latitud unidades="decimales de grados">40.08715476896685</latitud>
+            <altitud unidades="metros">466</altitud>
+            <distancia unidades="kilómetros">155</distancia>
+        </punto-anonimo>
+        <punto-anonimo nombre="el Caragol de Panxa">
+            <longitud unidades="decimales de grados">0.021134614383696942</longitud>
+            <latitud unidades="decimales de grados">40.07695592775889</latitud>
+            <altitud unidades="metros">560</altitud>
+            <distancia unidades="kilómetros">159</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">-0.008740116211212418</longitud>
+            <latitud unidades="decimales de grados">40.026528800361056</latitud>
+            <altitud unidades="metros">30</altitud>
+            <distancia unidades="kilómetros">169</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">-0.043059229381334524</longitud>
+            <latitud unidades="decimales de grados">40.00513038465436</latitud>
+            <altitud unidades="metros">25</altitud>
+            <distancia unidades="kilómetros">173</distancia>
+        </punto-anonimo>
+        <punto-anonimo>
+            <longitud unidades="decimales de grados">-0.02211654187587449</longitud>
+            <latitud unidades="decimales de grados">39.99336098275008</latitud>
+            <altitud unidades="metros">14</altitud>
+            <distancia unidades="kilómetros">176</distancia>
+        </punto-anonimo>
+        
+    </puntos-anonimos>
+    <primeros>
+        <clasificados-etapa nombre="T. Pogacar" posicion="1" tiempo="04:12:40">
+
+        </clasificados-etapa>
+        <clasificados-etapa nombre="E. Mas" posicion="2" tiempo="04:12:40" diferencia="PT0S">
+            
+        </clasificados-etapa>
+        <clasificados-etapa nombre="R. Debruyne" posicion="3" tiempo="04:13:26" diferencia="PT46S">
+            
+        </clasificados-etapa>
+        <general nombre="T. Pogacar" posicion="1">
+
+        </general>
+        <general nombre="E. Mas" posicion="2" diferencia="PT3M34S">
+            
+        </general>
+        <general nombre="P. Roglic" posicion="3" diferencia="PT4M21S">
+            
+        </general>
+        <equipos nombre="DECATHLON CMA CGM TEAM" posicion="1">
+
+        </equipos>
+        <equipos nombre="UAE TEAM EMIRATES XRG" posicion="2" diferencia="PT4M22S">
+            
+        </equipos>
+        <equipos nombre="NETCOMPANY INEOS CYCLING TEAM" posicion="3" diferencia="PT16M1S">
+            
+        </equipos>
+    </primeros>
+</etapa>

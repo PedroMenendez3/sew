@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+<name>Alcossebre a Castelló</name>
+<Style id='puntoRojo'>
+<IconStyle>
+<Icon>
+<href>http://maps.google.com/mapfiles/ms/icons/red-dot.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Style id='puntoVerde'>
+<IconStyle>
+<Icon>
+<href>http://maps.google.com/mapfiles/ms/icons/green-dot.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Style id='puntoAzul'>
+<IconStyle>
+<Icon>
+<href>http://maps.google.com/mapfiles/ms/icons/blue-dot.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Style id='puntoAmarillo'>
+<IconStyle>
+<Icon>
+<href>http://maps.google.com/mapfiles/ms/icons/yellow-dot.png</href>
+</Icon>
+</IconStyle>
+</Style>
+<Style id='lineaRoja'>
+<LineStyle>
+<color>ff0000ff</color>
+<width>5</width>
+</LineStyle>
+</Style>
+<Placemark>
+<name>Salida: Alcossebre</name>
+<styleUrl>#puntoRojo</styleUrl>
+<Point>
+<coordinates>0.24637886005159468,40.25208843246333,61</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.22550705346686656,40.28099727585061,152</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Alcalà de Xivert</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.2292226483745205,40.30621140518416,158</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.18945270186729118,40.30196437627948,252</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.17304415750793622,40.29526901445062,185</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Cuevas de vinromá</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.13266623793039153,40.3199370260639,225</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>La torre d'en Doménec</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.07753981942464752,40.26040590861103,285</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.03618650838622671,40.274380755132185,475</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Puerto (segunda)</name>
+<styleUrl>#puntoVerde</styleUrl>
+<Point>
+<coordinates>0.028613624078055677,40.30035207423199,804</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.02619374386143433,40.3252218792009,831</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.0500059735741062,40.3498130835499,661</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Albocàsser</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.023368225039393745,40.356328427008464,531</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>-0.04709641645159285,40.29866131546185,470</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Puerto (tercera)</name>
+<styleUrl>#puntoVerde</styleUrl>
+<Point>
+<coordinates>-0.03292570652929555,40.276302987908295,785</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Benlloc</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.025157850774727836,40.21047915753382,308</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>la Vall d'Alba</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>-0.033969017574786375,40.18093466567088,307</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Torre de la sal</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.14981490533552447,40.13674460533667,9</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.09659160655416882,40.05873208815531,18</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Sprint (intermedio)</name>
+<styleUrl>#puntoAzul</styleUrl>
+<Point>
+<coordinates>0.06577228197922974,40.056233794649394,12</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>El reboll, primera pasada</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.04578001136632342,40.05545459723432,81</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.03487951388047953,40.077525110864606,368</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Puerto (segunda)</name>
+<styleUrl>#puntoVerde</styleUrl>
+<Point>
+<coordinates>0.026780232422614656,40.07539234658721,422</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>-0.008740116211212418,40.026528800361056,25</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Benicàssim</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.07146957903420663,40.05433947269255,6</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>El reboll, segunda pasada</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.04578001136632342,40.05545459723432,75</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.046233212123189836,40.08715476896685,466</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Puerto (primera)</name>
+<styleUrl>#puntoVerde</styleUrl>
+<Point>
+<coordinates>0.031016042501969737,40.08580993898983,716</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>el Caragol de Panxa</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>0.021134614383696942,40.07695592775889,560</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>-0.008740116211212418,40.026528800361056,30</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>-0.043059229381334524,40.00513038465436,25</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Punto Anónimo</name>
+<styleUrl>#puntoAmarillo</styleUrl>
+<Point>
+<coordinates>-0.02211654187587449,39.99336098275008,14</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Meta: Castelló</name>
+<styleUrl>#puntoRojo</styleUrl>
+<Point>
+<coordinates>-0.033418816413908044,39.975854966707615,20</coordinates>
+</Point>
+</Placemark>
+<Placemark>
+<name>Ruta completa de la etapa</name>
+<styleUrl>#lineaRoja</styleUrl>
+<LineString>
+<extrude>1</extrude>
+<tessellate>1</tessellate>
+<altitudeMode>relativeToGround</altitudeMode>
+<coordinates>
+0.24637886005159468,40.25208843246333,61
+0.22550705346686656,40.28099727585061,152
+0.2292226483745205,40.30621140518416,158
+0.18945270186729118,40.30196437627948,252
+0.17304415750793622,40.29526901445062,185
+0.13266623793039153,40.3199370260639,225
+0.07753981942464752,40.26040590861103,285
+0.03618650838622671,40.274380755132185,475
+0.028613624078055677,40.30035207423199,804
+0.02619374386143433,40.3252218792009,831
+0.0500059735741062,40.3498130835499,661
+0.023368225039393745,40.356328427008464,531
+-0.04709641645159285,40.29866131546185,470
+-0.03292570652929555,40.276302987908295,785
+0.025157850774727836,40.21047915753382,308
+-0.033969017574786375,40.18093466567088,307
+0.14981490533552447,40.13674460533667,9
+0.09659160655416882,40.05873208815531,18
+0.06577228197922974,40.056233794649394,12
+0.04578001136632342,40.05545459723432,81
+0.03487951388047953,40.077525110864606,368
+0.026780232422614656,40.07539234658721,422
+-0.008740116211212418,40.026528800361056,25
+0.07146957903420663,40.05433947269255,6
+0.04578001136632342,40.05545459723432,75
+0.046233212123189836,40.08715476896685,466
+0.031016042501969737,40.08580993898983,716
+0.021134614383696942,40.07695592775889,560
+-0.008740116211212418,40.026528800361056,30
+-0.043059229381334524,40.00513038465436,25
+-0.02211654187587449,39.99336098275008,14
+-0.033418816413908044,39.975854966707615,20
+</coordinates>
+</LineString>
+</Placemark>
+</Document>
+</kml>

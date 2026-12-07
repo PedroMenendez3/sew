@@ -1,0 +1,69 @@
+<!ELEMENT etapa (longitud-etapa,velocidad-media-ganador, desnivel,
+                 referencia, referencia, referencia+, fotografia+,
+                 video+, sonido+, puntos, hitos, puntos-anonimos, primeros)>
+<!ELEMENT longitud-etapa (#PCDATA)>
+<!ELEMENT velocidad-media-ganador (#PCDATA)>
+<!ELEMENT desnivel (#PCDATA)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT fotografia (#PCDATA)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT sonido (#PCDATA)>
+<!ELEMENT puntos (lugar-salida, lugar-meta)>
+<!ELEMENT lugar-salida (longitud, latitud, altitud)>
+<!ELEMENT lugar-meta (longitud, latitud, altitud)>
+<!ELEMENT hitos (puerto*,sprint*)>
+<!ELEMENT puerto (longitud,latitud,altitud,distancia)>
+<!ELEMENT sprint (longitud,latitud,altitud,distancia)>
+<!ELEMENT puntos-anonimos (punto-anonimo*)>
+<!ELEMENT punto-anonimo (longitud,latitud,altitud,distancia)>
+<!ELEMENT primeros (clasificados-etapa, clasificados-etapa, clasificados-etapa,
+                    general, general, general,
+                    equipos,equipos,equipos)>
+<!ELEMENT clasificados-etapa (#PCDATA)>
+<!ELEMENT general (#PCDATA)>
+<!ELEMENT equipos (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ELEMENT latitud (#PCDATA)>
+<!ELEMENT altitud (#PCDATA)>
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST etapa
+    nombre CDATA #REQUIRED
+    numero CDATA #REQUIRED
+    fecha CDATA #REQUIRED
+    tiempo-ganador CDATA #REQUIRED
+    ciudad-inicial CDATA #REQUIRED
+    ciudad-final CDATA #REQUIRED
+    tipo (llana|montana|contrarreloj-individual|contrarreloj-equipos|media-montana) #REQUIRED>
+<!ATTLIST longitud-etapa 
+    unidades CDATA #REQUIRED>
+<!ATTLIST velocidad-media-ganador 
+    unidades CDATA #REQUIRED>
+<!ATTLIST desnivel 
+    unidades CDATA #REQUIRED>
+<!ATTLIST puerto 
+    categoria (primera|segunda|tercera|especial|bonificado) #REQUIRED>
+<!ATTLIST sprint 
+    tipo (intermedio|bonificado) #REQUIRED>
+<!ATTLIST punto-anonimo
+    nombre CDATA #IMPLIED>
+<!ATTLIST clasificados-etapa
+    nombre CDATA #REQUIRED
+    posicion CDATA #REQUIRED
+    tiempo CDATA #IMPLIED
+    diferencia CDATA #IMPLIED>
+<!ATTLIST general
+    nombre CDATA #REQUIRED
+    posicion CDATA #REQUIRED
+    diferencia CDATA #IMPLIED>
+<!ATTLIST equipos
+    nombre CDATA #REQUIRED
+    posicion CDATA #REQUIRED
+    diferencia CDATA #IMPLIED>
+<!ATTLIST longitud 
+    unidades CDATA #REQUIRED>
+<!ATTLIST latitud 
+    unidades CDATA #REQUIRED>
+<!ATTLIST altitud 
+    unidades CDATA #REQUIRED>
+<!ATTLIST distancia 
+    unidades CDATA #REQUIRED>

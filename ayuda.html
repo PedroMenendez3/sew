@@ -16,6 +16,9 @@
     <!--Enlace a las hojas de estilo-->
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
 </head>
 
 <body>
@@ -23,25 +26,35 @@
     <h1>
         <a href="index.html" title="Página inicial">LaVuelta2026</a>
     </h1>
+    <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
     <nav>
         <a href="index.html" title="Página inicial">Inicio</a>
         <a href="ciclista.html" title="Información del ciclista">Ciclista</a>
         <a href="equipo.html" title="Información del equipo">Equipo</a>
         <a href="etapa.html" title="Información de la etapa">Etapa</a>
         <a href="meteorologia.html" title="Información de la meteorologia">Meteorologia</a>
-        <a href="clasificaciones.html" title="Información de las clasificaciones">Clasificaciones</a>
+        <a href="clasificaciones.php" title="Información de las clasificaciones">Clasificaciones</a>
         <a href="juegos.html" title="Juegos de la pagina">Juegos</a>
         <a href="ayuda.html" title="Ayuda de la pagina" aria-current="page">Ayuda</a>
     </nav>
-   </header>
-   <nav aria-label="migas">
+    </header>
+    <!--Herramientas-->
+   <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img alt="icono lupa" src="multimedia/buscador.png" width="16" height="16"/></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..."/>
+        </search>
+        <a href="php/admin.php" title="Administración"><img alt="icono admin" src="multimedia/admin.png" width="16" height="16"/> Admin</a>
+    </div>
+    
+    <nav aria-label="migas">
         <ol>
             <li><a href="index.html" title="Página inicial">Inicio</a></li>
             <li> | </li>
             <li>Ayuda</li>
         </ol>
-   </nav>
-   <main>
+    </nav>
+    <main>
         <p>
         Esta página sirve como ayuda para utilizar el resto de la página de web. Aquí se especificarán 
         casos en los que podría ser necesaria una ayuda adicional en los distintos apartados y elementos de la página.
@@ -52,11 +65,7 @@
         <section>
             <h3>Inicio</h3>
             <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-    laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-    proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                Página principal de la web. Contiene un carrusel con imágenes sobre La Vuelta 26
             </p>
         </section>
         <section>
@@ -66,49 +75,35 @@
         </section>
         <section>
             <h3>Equipo</h3>
-            <p>Incluye plantillas con información básica sobre el equipo</p>
+            <p>Incluye plantillas con información básica sobre los integrantes del equipo, además de información básica del mismo, como su categoria, directores, su codigo UCI o un enlace a su pagina web en La Vuelta</p>
         </section>
         <section>
             <h3>Etapa</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-    laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-    proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Permite selccionar un archivo xml de la etapa para mostrar información relevante de la misma, como longitud y desnivel, clasificaciones, referencias, 
+                contenido multimedia, la altimetría de la misma o un mapa interactivo para ver su recorrido.</p>
         </section>
         <section>
             <h3>Meteorologia</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-    laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-    proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Aparece información sobre la ciudad de salida de la etapa, como su gentilicio, la población o las coordenadas, asi como la informacion del tiempo en el dia actual</p>
         </section>
         <section>
             <h3>Clasificaciones</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-    laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-    proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Esta página contiene las clasificaciones oficiales de la etapa 6 (Alcossebre > Castelló), indicando la posición, el dorsal, el ciclista, el pais, el equipo y el tiempo para las 
+                clasificaciones individuales, y posicion, codigo uci del equipo, el nombre del equipo y su tiempo total para la clasificación por equipos.
+            </p>
         </section>
         <section>
             <h3>Juegos</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-    laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-    proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Contiene un formulario para comprobar tus conocimientos sobre la etapa de la vuelta. VER BAJO TU PROPIA RESPONSABILIDAD. Las respuestas correctas son: 
+               Numero: 6; Fecha: 22/08/2026; Ciudad de salida: Alcossebre; Ciudad de llegada: Castelló; Tipo de etapa: Media montaña; Hitos de la etapa: Puerto de montaña y Sprint intermedio; 
+               Longitud: 177.5; Desnivel: 3080.
+            </p>
         </section>
         <section>
             <h3>Ayuda</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
-    labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
-    laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-    voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-    proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Página de ayuda para el resto de la web. Contiene información sobre el resto de contenidos del sitio.</p>
         </section>
-   </main>
+    </main>
    
 
     <footer>
