@@ -422,7 +422,7 @@ class GestorBaseDatos
                     $dorsal = (int) $corredor->dorsal;
                     $posicion = (int) $corredor->puesto;
 
-                    // Omite registros ficticios (ej. etapa 3 sin datos con dorsal '0') o corredores sin puesto numérico
+                    // Omite registros ficticios 
                     if ($dorsal <= 0 || $posicion <= 0) {
                         continue;
                     }

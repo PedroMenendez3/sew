@@ -111,3 +111,15 @@ input[type="search"]{
 section:has(video){
     row-gap: 0.5em;
 }
+
+/* Especificidad: 003 */
+header nav a {
+    border: 0.1em solid var(--color-secundario);
+    padding: 0.4em 0.8em;
+}
+
+/* Especificidad: 013 */
+header nav a:hover {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+}
