@@ -123,3 +123,9 @@ header nav a:hover {
     background-color: var(--color-secundario);
     color: var(--color-principal);
 }
+
+/* Especificidad: 002 */
+search > p {
+    font-size: 0.85em;
+    margin: 0.3em 0 0 0;
+}

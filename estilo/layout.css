@@ -177,6 +177,13 @@ main > section > div {
         flex-direction: column;
         gap: 0.5em; 
     }
+
+    /* Especificidad: 002*/
+    main pre{
+        max-width: 100%;
+        white-space: pre-wrap; /*conserva los espacios en blanco y los saltos de línea, pero permite ajustar el texto*/
+        overflow-wrap: anywhere; /*evita el scroll horizontal en la líneas largas */
+    }
 }
 
 @media (max-width: 768px){

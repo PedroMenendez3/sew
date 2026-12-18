@@ -3,6 +3,9 @@ class Buscador{
         const lupa = document.querySelector("search label img");
         const input = document.querySelector("search input");
 
+        this.mensaje = document.createElement("p");
+        document.querySelector("search").appendChild(this.mensaje);
+
         lupa.addEventListener("click", this.buscar.bind(this));
         input.addEventListener("keypress", (event) => {
             if(event.key == "Enter"){
@@ -15,7 +18,10 @@ class Buscador{
         this.limpiarBusqueda();
 
         const resultados = [];
-        const texto = document.querySelector("search input").value;
+        const texto = document.querySelector("search input").value.trim();
+        if(texto === ""){
+            return;
+        }
 
         // Creacion del objeto RegExp con el texto a buscar
         const regexp = new RegExp(texto, "gi");
@@ -44,6 +50,13 @@ class Buscador{
                 return marca;
             }));
         })
+
+        const marcados = document.querySelectorAll("mark");
+        this.mensaje.textContent = "Resultados encontrados: " + marcados.length;
+
+        if(marcados.length > 0){
+            marcados[0].scrollIntoView({behavior: "smooth", block: "center"});
+        }
     }
 
     limpiarBusqueda(){
@@ -53,6 +66,9 @@ class Buscador{
             const nodoTexto = document.createTextNode(mark.textContent);
             mark.replaceWith(nodoTexto);
         })
+
+        document.body.normalize();
+        this.mensaje.textContent = "";
     }
 }
 
